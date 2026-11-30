@@ -105,71 +105,6 @@
     ]
   },
   {
-    "section_title": "नए और ट्रेंडिंग गाने",
-    "items": [
-      {
-        "id": "RDCLAK5uy_ksEjgm3H_7zOJ_RHzRjN1wY-_FFcs7aAU",
-        "name": "RELEASED",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_ksEjgm3H_7zOJ_RHzRjN1wY-_FFcs7aAU.jpg"
-      },
-      {
-        "id": "RDCLAK5uy_nNhhgRET3NcJ4SJBvqhAIJ6t7vjsQYowc",
-        "name": "न्यू म्यूज़िक हिंदी",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nNhhgRET3NcJ4SJBvqhAIJ6t7vjsQYowc.jpg"
-      },
-      {
-        "id": "RDCLAK5uy_kkkZR6KAV5kBSqDCeaBb_pDDhA83VGFwg",
-        "name": "पॉप बिफोर इट ब्रेक्स",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kkkZR6KAV5kBSqDCeaBb_pDDhA83VGFwg.jpg"
-      },
-      {
-        "id": "RDCLAK5uy_mk3xwsayv9PxawuXS-U6ao9eMeNmSwYAM",
-        "name": "न्यू म्यूज़िक पंजाबी",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mk3xwsayv9PxawuXS-U6ao9eMeNmSwYAM.jpg"
-      },
-      {
-        "id": "RDCLAK5uy_l8CaYQvBQWVT2st1VsW9JjODWisR_vd3U",
-        "name": "न्यू म्यूज़िक तेलुगु",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_l8CaYQvBQWVT2st1VsW9JjODWisR_vd3U.jpg"
-      },
-      {
-        "id": "RDCLAK5uy_nVQAtE2KBWk-ROQIc5o39Oup3hOLnYV0g",
-        "name": "न्यू म्यूज़िक तमिल",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nVQAtE2KBWk-ROQIc5o39Oup3hOLnYV0g.jpg"
-      },
-      {
-        "id": "RDCLAK5uy_k66J6mE65JgdE4zoeNSzmw_16JB_ueINE",
-        "name": "न्यू इंडियन पॉप",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_k66J6mE65JgdE4zoeNSzmw_16JB_ueINE.jpg"
-      },
-      {
-        "id": "RDCLAK5uy_mDTfR8UPbTurG-Riq7QDI5mjT4a7H5eoI",
-        "name": "एकदम फ़्रेश",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mDTfR8UPbTurG-Riq7QDI5mjT4a7H5eoI.jpg"
-      },
-      {
-        "id": "RDCLAK5uy_l8jPcXx__5Dsu2D7vTiXPlO8pZhZsjBFk",
-        "name": "न्यू इंडियन इंडी",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_l8jPcXx__5Dsu2D7vTiXPlO8pZhZsjBFk.jpg"
-      },
-      {
-        "id": "RDCLAK5uy_nTkyDVpCk3iCQG_3bDJyhGgb1uzcBZM4A",
-        "name": "न्यू म्यूज़िक हरयाणवी",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nTkyDVpCk3iCQG_3bDJyhGgb1uzcBZM4A.jpg"
-      },
-      {
-        "id": "RDCLAK5uy_k7O9KByATGA1TqFYhyOkylpJ6fM1avtww",
-        "name": "क्लॉट राइजिंग : न्यू हिप हॉप",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_k7O9KByATGA1TqFYhyOkylpJ6fM1avtww.jpg"
-      },
-      {
-        "id": "RDCLAK5uy_nGZRi-an-ruqiZlNJSGhCDHucdp2FBNfI",
-        "name": "नया आर एंड बी",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nGZRi-an-ruqiZlNJSGhCDHucdp2FBNfI.jpg"
-      }
-    ]
-  },
-  {
     "section_title": "Today's Global Hits",
     "items": [
       {
@@ -260,6 +195,71 @@
     ]
   },
   {
+    "section_title": "नए और ट्रेंडिंग गाने",
+    "items": [
+      {
+        "id": "RDCLAK5uy_ksEjgm3H_7zOJ_RHzRjN1wY-_FFcs7aAU",
+        "name": "RELEASED",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_ksEjgm3H_7zOJ_RHzRjN1wY-_FFcs7aAU.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_nNhhgRET3NcJ4SJBvqhAIJ6t7vjsQYowc",
+        "name": "न्यू म्यूज़िक हिंदी",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nNhhgRET3NcJ4SJBvqhAIJ6t7vjsQYowc.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_kkkZR6KAV5kBSqDCeaBb_pDDhA83VGFwg",
+        "name": "पॉप बिफोर इट ब्रेक्स",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kkkZR6KAV5kBSqDCeaBb_pDDhA83VGFwg.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_mk3xwsayv9PxawuXS-U6ao9eMeNmSwYAM",
+        "name": "न्यू म्यूज़िक पंजाबी",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mk3xwsayv9PxawuXS-U6ao9eMeNmSwYAM.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_l8CaYQvBQWVT2st1VsW9JjODWisR_vd3U",
+        "name": "न्यू म्यूज़िक तेलुगु",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_l8CaYQvBQWVT2st1VsW9JjODWisR_vd3U.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_nVQAtE2KBWk-ROQIc5o39Oup3hOLnYV0g",
+        "name": "न्यू म्यूज़िक तमिल",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nVQAtE2KBWk-ROQIc5o39Oup3hOLnYV0g.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_k66J6mE65JgdE4zoeNSzmw_16JB_ueINE",
+        "name": "न्यू इंडियन पॉप",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_k66J6mE65JgdE4zoeNSzmw_16JB_ueINE.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_mDTfR8UPbTurG-Riq7QDI5mjT4a7H5eoI",
+        "name": "एकदम फ़्रेश",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mDTfR8UPbTurG-Riq7QDI5mjT4a7H5eoI.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_l8jPcXx__5Dsu2D7vTiXPlO8pZhZsjBFk",
+        "name": "न्यू इंडियन इंडी",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_l8jPcXx__5Dsu2D7vTiXPlO8pZhZsjBFk.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_nTkyDVpCk3iCQG_3bDJyhGgb1uzcBZM4A",
+        "name": "न्यू म्यूज़िक हरयाणवी",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nTkyDVpCk3iCQG_3bDJyhGgb1uzcBZM4A.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_k7O9KByATGA1TqFYhyOkylpJ6fM1avtww",
+        "name": "क्लॉट राइजिंग : न्यू हिप हॉप",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_k7O9KByATGA1TqFYhyOkylpJ6fM1avtww.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_nGZRi-an-ruqiZlNJSGhCDHucdp2FBNfI",
+        "name": "नया आर एंड बी",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nGZRi-an-ruqiZlNJSGhCDHucdp2FBNfI.jpg"
+      }
+    ]
+  },
+  {
     "section_title": "Weekly Top Music Videos by Language",
     "items": [
       {
@@ -296,6 +296,71 @@
         "id": "PL4fGSI1pDJn49TUu37nJoN2QTeYuRwmNv",
         "name": "इस हफ़्ते के सबसे लोकप्रिय अंतरराष्ट्रीय म्यूज़िक वीडियो",
         "img": "https://onyxmusic.github.io/images/PL4fGSI1pDJn49TUu37nJoN2QTeYuRwmNv.jpg"
+      }
+    ]
+  },
+  {
+    "section_title": "Cosy season🧣",
+    "items": [
+      {
+        "id": "RDCLAK5uy_krbBs7P2iEb30IODyVbiOXWyhZtAIX9Uk",
+        "name": "अनकट बॉलीवुड",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_krbBs7P2iEb30IODyVbiOXWyhZtAIX9Uk.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_n6jK9GV8FBmdPDSDCmBlo6PA1QNklTAYM",
+        "name": "अनकट इंडियन इंडी",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_n6jK9GV8FBmdPDSDCmBlo6PA1QNklTAYM.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_n41V9iqmjro6caBDuDD1E4eWs5yTb5_OY",
+        "name": "बॉलीवुड लो-फाई",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_n41V9iqmjro6caBDuDD1E4eWs5yTb5_OY.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_kt3gC0XuT4rhFT3nXCLAhprwdQ0xieyYA",
+        "name": "इश्क सूफ़ीयाना",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kt3gC0XuT4rhFT3nXCLAhprwdQ0xieyYA.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_mz9kGQ27-4swVW5uf7nymRgm6sDmiiNrw",
+        "name": "लेट नाइट मेलॅडीज़: मलयालम",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mz9kGQ27-4swVW5uf7nymRgm6sDmiiNrw.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_mYppM_DC6oR57WmGy4MSszLb3HC6u-EKs",
+        "name": "3AM ग़ज़ल",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mYppM_DC6oR57WmGy4MSszLb3HC6u-EKs.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_ldlzL2s_AGxVVjoBSwTwFoAdaWDwg_kzo",
+        "name": "महफ़िल-ए-क़व्वाली",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_ldlzL2s_AGxVVjoBSwTwFoAdaWDwg_kzo.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_miAacfMxVybbt7ketqqnPPbH9LDn1TavU",
+        "name": "बॉलीवुड रोमांटिक मोमेंट्स",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_miAacfMxVybbt7ketqqnPPbH9LDn1TavU.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_mBzss6KO6IYWRAhU1Bg3kAjezXnhepDpc",
+        "name": "कन्नड़ मेलोडीज़",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mBzss6KO6IYWRAhU1Bg3kAjezXnhepDpc.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_lSqYGQEAtiYJfuguBN7589y5X6cuZA1rE",
+        "name": "चिल आई-पॉप",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lSqYGQEAtiYJfuguBN7589y5X6cuZA1rE.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_m-0Smqj6g-W6yGkNSxxDsFrLpr38gV920",
+        "name": "एकदम चिल",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_m-0Smqj6g-W6yGkNSxxDsFrLpr38gV920.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_maRVIqvc2DS1d9mklbbV_Unht_q3qZH0U",
+        "name": "मिडनाइट रोमैंस: तमिल",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_maRVIqvc2DS1d9mklbbV_Unht_q3qZH0U.jpg"
       }
     ]
   },

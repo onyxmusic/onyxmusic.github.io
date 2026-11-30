@@ -1,5 +1,70 @@
 [
   {
+    "section_title": "今年的音樂精選",
+    "items": [
+      {
+        "id": "RDCLAK5uy_n0Xr0eqA3InX0-aWumDI4H0tLUy0HT_2A",
+        "name": "Mandopop Hits 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_n0Xr0eqA3InX0-aWumDI4H0tLUy0HT_2A.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_lbgRdiV-GyaXmUSK_W70Y8L9HQs-r3mwM",
+        "name": "Cantopop Hits 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lbgRdiV-GyaXmUSK_W70Y8L9HQs-r3mwM.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_kzUu34SmvpOIGJWGrYF_VNa358J0BO5t4",
+        "name": "K-Pop Hits 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kzUu34SmvpOIGJWGrYF_VNa358J0BO5t4.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_mtKQttdFDfL4DPBvYpUhevav962eQbmgM",
+        "name": "Pop Hits 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mtKQttdFDfL4DPBvYpUhevav962eQbmgM.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_m23E_NbqbZSFVGIlXevWRi958ALEkdJKg",
+        "name": "J-Pop Hits 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_m23E_NbqbZSFVGIlXevWRi958ALEkdJKg.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_meqGH_EbomopGMRo5yDWESLqHRa8fyxz0",
+        "name": "Hip Hop Hits 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_meqGH_EbomopGMRo5yDWESLqHRa8fyxz0.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_nU1LpD1thHP1O8IzkVUi_0YErbUG2iI0E",
+        "name": "Rock Hits 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nU1LpD1thHP1O8IzkVUi_0YErbUG2iI0E.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_kHuLGBRAcZKzBFZVa_JWqHcLC-zk1FAeU",
+        "name": "Dance & Electronic Hits 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kHuLGBRAcZKzBFZVa_JWqHcLC-zk1FAeU.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_nVXvmhZeSn-DU1UVXtHTsoQDYfDFZ2JiA",
+        "name": "R&B Hits 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nVXvmhZeSn-DU1UVXtHTsoQDYfDFZ2JiA.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_kdANCD6oERfOituZ_n2iXn_vAz5jOEHbg",
+        "name": "Alternative Hits 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kdANCD6oERfOituZ_n2iXn_vAz5jOEHbg.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_lfcqTTRHmq5qb176uro71If8bZGVUNryg",
+        "name": "Indie Hits 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lfcqTTRHmq5qb176uro71If8bZGVUNryg.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_ngw09FlWU5JrLSgxOEL_Vv7sHI0gh4bG8",
+        "name": "Country Hits 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_ngw09FlWU5JrLSgxOEL_Vv7sHI0gh4bG8.jpg"
+      }
+    ]
+  },
+  {
     "section_title": "近期人氣歌曲",
     "items": [
       {
