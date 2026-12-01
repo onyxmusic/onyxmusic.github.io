@@ -1,5 +1,65 @@
 [
   {
+    "section_title": "El año en la música",
+    "items": [
+      {
+        "id": "RDCLAK5uy_kGpqG6bfEERr8Z22HGG4ak3AUXza4PJtA",
+        "name": "Los hits de 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kGpqG6bfEERr8Z22HGG4ak3AUXza4PJtA.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_n8CHz_UTfLLCsGt0kvlZ-q3ceruJD08Gw",
+        "name": "Éxitos de Música Tropical 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_n8CHz_UTfLLCsGt0kvlZ-q3ceruJD08Gw.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_kiS89OR3X79RdhBZenFioPQc4GfGPN35s",
+        "name": "Éxitos de Urbano 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kiS89OR3X79RdhBZenFioPQc4GfGPN35s.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_mSZppfDVx9sinlQD9WPAR45o8w167M1HQ",
+        "name": "Éxitos de Reggaeton 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mSZppfDVx9sinlQD9WPAR45o8w167M1HQ.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_mWDHJ0oQRzv-b38_IuleDQ9_efMiJm81U",
+        "name": "Éxitos Latinos del 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mWDHJ0oQRzv-b38_IuleDQ9_efMiJm81U.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_kzUu34SmvpOIGJWGrYF_VNa358J0BO5t4",
+        "name": "Éxitos de K-Pop 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kzUu34SmvpOIGJWGrYF_VNa358J0BO5t4.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_kHuLGBRAcZKzBFZVa_JWqHcLC-zk1FAeU",
+        "name": "Éxitos de Dance y Electrónica 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kHuLGBRAcZKzBFZVa_JWqHcLC-zk1FAeU.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_mmXRqAbBe7uSclNfDmF-BShpA4KtoaFcY",
+        "name": "Éxitos Alternativos e Indie 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mmXRqAbBe7uSclNfDmF-BShpA4KtoaFcY.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_lfcqTTRHmq5qb176uro71If8bZGVUNryg",
+        "name": "Éxitos Indie 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lfcqTTRHmq5qb176uro71If8bZGVUNryg.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_kVoacrzoU7YVPsxHBAjZVI-ZF0eYMG-MM",
+        "name": "Éxitos de Pop 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kVoacrzoU7YVPsxHBAjZVI-ZF0eYMG-MM.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_kdANCD6oERfOituZ_n2iXn_vAz5jOEHbg",
+        "name": "Éxitos Alternativos 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kdANCD6oERfOituZ_n2iXn_vAz5jOEHbg.jpg"
+      }
+    ]
+  },
+  {
     "section_title": "Grandes éxitos del momento",
     "items": [
       {
