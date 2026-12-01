@@ -1,5 +1,35 @@
 [
   {
+    "section_title": "Müzikte Bu Yıl",
+    "items": [
+      {
+        "id": "RDCLAK5uy_kCmxQawY5qOCUv4Rb4ZnvXmNec1zUve04",
+        "name": "2026'nın Hitleri",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kCmxQawY5qOCUv4Rb4ZnvXmNec1zUve04.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_kFWYQF_zBFVxHBxh08PBC5aKq074s0jPA",
+        "name": "Türkçe Pop Hitleri 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kFWYQF_zBFVxHBxh08PBC5aKq074s0jPA.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_m0v5bHA7Vfr-o44IDCsz4cbPNELTbfeVo",
+        "name": "Arabesk Hitleri 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_m0v5bHA7Vfr-o44IDCsz4cbPNELTbfeVo.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_novsxJ_Tm6ICOZ9-nF_ZeyEYhcYDnkTy8",
+        "name": "Türkçe Rap Hitleri 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_novsxJ_Tm6ICOZ9-nF_ZeyEYhcYDnkTy8.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_nD5-SDKQHHLSNXGKN9B2P3DNkTueb1MNQ",
+        "name": "Türkçe Rock & İndie Hitleri 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nD5-SDKQHHLSNXGKN9B2P3DNkTueb1MNQ.jpg"
+      }
+    ]
+  },
+  {
     "section_title": "Yaz 2026 Hatırası",
     "items": [
       {

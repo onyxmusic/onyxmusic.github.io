@@ -1,5 +1,60 @@
 [
   {
+    "section_title": "This year in music",
+    "items": [
+      {
+        "id": "RDCLAK5uy_n4fqxTQ9pFE7-cv4fo2I8UpndDN8feM1s",
+        "name": "Hits of 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_n4fqxTQ9pFE7-cv4fo2I8UpndDN8feM1s.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_lvsJjhLzHoBcMJgsjxa-_5_uBys41yJ74",
+        "name": "Pop Hits 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lvsJjhLzHoBcMJgsjxa-_5_uBys41yJ74.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_kSfq_RBs5Cw5wPXoqYRYDEe_Rvtbe5wMw",
+        "name": "Dance Hits 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kSfq_RBs5Cw5wPXoqYRYDEe_Rvtbe5wMw.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_lWDmymFwyf91hcCHqvtIMnKedeZ_aIlEM",
+        "name": "Rock Hits 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lWDmymFwyf91hcCHqvtIMnKedeZ_aIlEM.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_lDPXqqmlAeFUH3xglgBk4i3jWhhZMyOrg",
+        "name": "Indie Hits 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lDPXqqmlAeFUH3xglgBk4i3jWhhZMyOrg.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_kjPAhB7GpPppmkj5pZsp80yf7i8xxaHII",
+        "name": "Metal Hits 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kjPAhB7GpPppmkj5pZsp80yf7i8xxaHII.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_nl928ngAnlRB9yBqRa_zmbZGIjIUaTLD8",
+        "name": "UK Rap Hits 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nl928ngAnlRB9yBqRa_zmbZGIjIUaTLD8.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_lSxdVc0J4HxOJPw_GRThMqqYDk1nGDsLU",
+        "name": "Grime Hits 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lSxdVc0J4HxOJPw_GRThMqqYDk1nGDsLU.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_mIxuM8iXEvWPdTf3hnySSgj3bv1oTwU4s",
+        "name": "Afropop Hits 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mIxuM8iXEvWPdTf3hnySSgj3bv1oTwU4s.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_l1k1YlTR-7Htq1KPfnaBcrkDf2NqADVG8",
+        "name": "UK R&B Hits 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_l1k1YlTR-7Htq1KPfnaBcrkDf2NqADVG8.jpg"
+      }
+    ]
+  },
+  {
     "section_title": "All The Hits",
     "items": [
       {

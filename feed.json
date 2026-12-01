@@ -1,6 +1,36 @@
 {
   "tr": [
     {
+      "section_title": "Müzikte Bu Yıl",
+      "items": [
+        {
+          "id": "RDCLAK5uy_kCmxQawY5qOCUv4Rb4ZnvXmNec1zUve04",
+          "name": "2026'nın Hitleri",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kCmxQawY5qOCUv4Rb4ZnvXmNec1zUve04.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_kFWYQF_zBFVxHBxh08PBC5aKq074s0jPA",
+          "name": "Türkçe Pop Hitleri 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kFWYQF_zBFVxHBxh08PBC5aKq074s0jPA.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_m0v5bHA7Vfr-o44IDCsz4cbPNELTbfeVo",
+          "name": "Arabesk Hitleri 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_m0v5bHA7Vfr-o44IDCsz4cbPNELTbfeVo.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_novsxJ_Tm6ICOZ9-nF_ZeyEYhcYDnkTy8",
+          "name": "Türkçe Rap Hitleri 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_novsxJ_Tm6ICOZ9-nF_ZeyEYhcYDnkTy8.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_nD5-SDKQHHLSNXGKN9B2P3DNkTueb1MNQ",
+          "name": "Türkçe Rock & İndie Hitleri 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nD5-SDKQHHLSNXGKN9B2P3DNkTueb1MNQ.jpg"
+        }
+      ]
+    },
+    {
       "section_title": "Yaz 2026 Hatırası",
       "items": [
         {
@@ -850,6 +880,71 @@
   ],
   "fr": [
     {
+      "section_title": "L'année 2026 en musique",
+      "items": [
+        {
+          "id": "RDCLAK5uy_mF8gF4VY3CZHqX4ekDPjiXJfTZcKDdCw4",
+          "name": "Hits de 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mF8gF4VY3CZHqX4ekDPjiXJfTZcKDdCw4.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_kShT0iOyrivNyCxf6D8QuJHTyp_2iwcMs",
+          "name": "Hits Rap Français 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kShT0iOyrivNyCxf6D8QuJHTyp_2iwcMs.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_kc7tgG2nEvVs7hr8f8uosnlotTRufON88",
+          "name": "Hits Pop Française 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kc7tgG2nEvVs7hr8f8uosnlotTRufON88.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_ldNRsEJchHtIycD4yXHk-sak8vtp1fhos",
+          "name": "Hits Pop Urbaine 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_ldNRsEJchHtIycD4yXHk-sak8vtp1fhos.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_kCDbzbMLGgT3X4ouS0ILznDKj_JpvxdKE",
+          "name": "Hits Dance & Electro 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kCDbzbMLGgT3X4ouS0ILznDKj_JpvxdKE.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_lX4DsdKUvIHhOUnP7t2bk84hD2jZ58j2E",
+          "name": "Hits Afro 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lX4DsdKUvIHhOUnP7t2bk84hD2jZ58j2E.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_lvsJjhLzHoBcMJgsjxa-_5_uBys41yJ74",
+          "name": "Hits Pop 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lvsJjhLzHoBcMJgsjxa-_5_uBys41yJ74.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_kzUu34SmvpOIGJWGrYF_VNa358J0BO5t4",
+          "name": "Hits K-Pop 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kzUu34SmvpOIGJWGrYF_VNa358J0BO5t4.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_meqGH_EbomopGMRo5yDWESLqHRa8fyxz0",
+          "name": "Hits Hip Hop 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_meqGH_EbomopGMRo5yDWESLqHRa8fyxz0.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_lDPXqqmlAeFUH3xglgBk4i3jWhhZMyOrg",
+          "name": "Hits Indie 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lDPXqqmlAeFUH3xglgBk4i3jWhhZMyOrg.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_lWDmymFwyf91hcCHqvtIMnKedeZ_aIlEM",
+          "name": "Hits Rock 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lWDmymFwyf91hcCHqvtIMnKedeZ_aIlEM.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_nOMCMcU_kbgvkLlvdRXM4lp_2rGZHSERA",
+          "name": "Hits Phonk 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nOMCMcU_kbgvkLlvdRXM4lp_2rGZHSERA.jpg"
+        }
+      ]
+    },
+    {
       "section_title": "Brise d'automne 🍂",
       "items": [
         {
@@ -1201,6 +1296,131 @@
     }
   ],
   "de": [
+    {
+      "section_title": "Weihnachten!",
+      "items": [
+        {
+          "id": "RDCLAK5uy_l-yvJLCG9TGJPtL7jXtliGkET8j-tSHU0",
+          "name": "Ultimative Weihnachtshits",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_l-yvJLCG9TGJPtL7jXtliGkET8j-tSHU0.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_maK3sxs3gzqay8lSrqJU4vAOwElcCzBiE",
+          "name": "Schlager Weihnachten",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_maK3sxs3gzqay8lSrqJU4vAOwElcCzBiE.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_mjABHmQQwWLNQKHSC9cLQ9Yg_Q_S6L6wo",
+          "name": "Neue Weihnachtshits",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mjABHmQQwWLNQKHSC9cLQ9Yg_Q_S6L6wo.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_l4mcmpPW7O1gQ6fwAB-Di95Ck5h_KCI0Q",
+          "name": "Traditionelle deutsche Weihnachtslieder",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_l4mcmpPW7O1gQ6fwAB-Di95Ck5h_KCI0Q.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_nA6JG7IerzmzPMOGq1NditZYwuws7EnqA",
+          "name": "Never-Ending Christmas",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nA6JG7IerzmzPMOGq1NditZYwuws7EnqA.jpg"
+        }
+      ]
+    },
+    {
+      "section_title": "Die Hits des Jahres 2026",
+      "items": [
+        {
+          "id": "RDCLAK5uy_ne5edDvuwxh-mYfP7Yn0psRzFOvDd_Igw",
+          "name": "Die Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_ne5edDvuwxh-mYfP7Yn0psRzFOvDd_Igw.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_nXcGm6iRgqKVnO_rT_V2LGAsAhc_Rvrss",
+          "name": "Schlager Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nXcGm6iRgqKVnO_rT_V2LGAsAhc_Rvrss.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_mY2Ebg_d4FadZ_0YNGiErI26K7Yy-fEcM",
+          "name": "Deutschrap Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mY2Ebg_d4FadZ_0YNGiErI26K7Yy-fEcM.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_k2QB9pXTvvogeRCpzeLfKXOXvaWhJv64g",
+          "name": "Deutschpop Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_k2QB9pXTvvogeRCpzeLfKXOXvaWhJv64g.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_lvsJjhLzHoBcMJgsjxa-_5_uBys41yJ74",
+          "name": "Pop Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lvsJjhLzHoBcMJgsjxa-_5_uBys41yJ74.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_kHuLGBRAcZKzBFZVa_JWqHcLC-zk1FAeU",
+          "name": "Dance & Electronic Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kHuLGBRAcZKzBFZVa_JWqHcLC-zk1FAeU.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_nOMCMcU_kbgvkLlvdRXM4lp_2rGZHSERA",
+          "name": "phonk Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nOMCMcU_kbgvkLlvdRXM4lp_2rGZHSERA.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_meqGH_EbomopGMRo5yDWESLqHRa8fyxz0",
+          "name": "Hip Hop Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_meqGH_EbomopGMRo5yDWESLqHRa8fyxz0.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_lWDmymFwyf91hcCHqvtIMnKedeZ_aIlEM",
+          "name": "Rock Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lWDmymFwyf91hcCHqvtIMnKedeZ_aIlEM.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_lDPXqqmlAeFUH3xglgBk4i3jWhhZMyOrg",
+          "name": "Indie Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lDPXqqmlAeFUH3xglgBk4i3jWhhZMyOrg.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_n6lXYSVeLdmzko1UVSHLPsBCChx2oxdR0",
+          "name": "Afrobeats Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_n6lXYSVeLdmzko1UVSHLPsBCChx2oxdR0.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_kzUu34SmvpOIGJWGrYF_VNa358J0BO5t4",
+          "name": "K-Pop Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kzUu34SmvpOIGJWGrYF_VNa358J0BO5t4.jpg"
+        }
+      ]
+    },
+    {
+      "section_title": "Winterzeit",
+      "items": [
+        {
+          "id": "RDCLAK5uy_mitVCVYI5xKeeUhLR3Prjk9yVFVR8paR0",
+          "name": "Winter Hits",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mitVCVYI5xKeeUhLR3Prjk9yVFVR8paR0.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_lE5hd-xT1yLqpoQWn8BOo99JL45hC31d8",
+          "name": "sanft",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lE5hd-xT1yLqpoQWn8BOo99JL45hC31d8.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_ldooV6iHaoPy6VKyVuHDq0DT4lh-3tRqQ",
+          "name": "Sanftes Piano",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_ldooV6iHaoPy6VKyVuHDq0DT4lh-3tRqQ.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_nHSqCJjDrW9HBhCNdF6tWPdnOMngOv0wA",
+          "name": "Die besten Hits zum Entspannen",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nHSqCJjDrW9HBhCNdF6tWPdnOMngOv0wA.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_kb7EBi6y3GrtJri4_ZH56Ms786DFEimbM",
+          "name": "Lo-Fi Loft",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kb7EBi6y3GrtJri4_ZH56Ms786DFEimbM.jpg"
+        }
+      ]
+    },
     {
       "section_title": "All-Time-Hits",
       "items": [
@@ -1659,6 +1879,61 @@
   ],
   "es": [
     {
+      "section_title": "This year in music",
+      "items": [
+        {
+          "id": "RDCLAK5uy_n4fqxTQ9pFE7-cv4fo2I8UpndDN8feM1s",
+          "name": "Hits of 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_n4fqxTQ9pFE7-cv4fo2I8UpndDN8feM1s.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_lvsJjhLzHoBcMJgsjxa-_5_uBys41yJ74",
+          "name": "Pop Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lvsJjhLzHoBcMJgsjxa-_5_uBys41yJ74.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_kSfq_RBs5Cw5wPXoqYRYDEe_Rvtbe5wMw",
+          "name": "Dance Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kSfq_RBs5Cw5wPXoqYRYDEe_Rvtbe5wMw.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_lWDmymFwyf91hcCHqvtIMnKedeZ_aIlEM",
+          "name": "Rock Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lWDmymFwyf91hcCHqvtIMnKedeZ_aIlEM.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_lDPXqqmlAeFUH3xglgBk4i3jWhhZMyOrg",
+          "name": "Indie Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lDPXqqmlAeFUH3xglgBk4i3jWhhZMyOrg.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_kjPAhB7GpPppmkj5pZsp80yf7i8xxaHII",
+          "name": "Metal Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kjPAhB7GpPppmkj5pZsp80yf7i8xxaHII.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_nl928ngAnlRB9yBqRa_zmbZGIjIUaTLD8",
+          "name": "UK Rap Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nl928ngAnlRB9yBqRa_zmbZGIjIUaTLD8.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_lSxdVc0J4HxOJPw_GRThMqqYDk1nGDsLU",
+          "name": "Grime Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lSxdVc0J4HxOJPw_GRThMqqYDk1nGDsLU.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_mIxuM8iXEvWPdTf3hnySSgj3bv1oTwU4s",
+          "name": "Afropop Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mIxuM8iXEvWPdTf3hnySSgj3bv1oTwU4s.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_l1k1YlTR-7Htq1KPfnaBcrkDf2NqADVG8",
+          "name": "UK R&B Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_l1k1YlTR-7Htq1KPfnaBcrkDf2NqADVG8.jpg"
+        }
+      ]
+    },
+    {
       "section_title": "All The Hits",
       "items": [
         {
@@ -2030,6 +2305,61 @@
     }
   ],
   "it": [
+    {
+      "section_title": "This year in music",
+      "items": [
+        {
+          "id": "RDCLAK5uy_n4fqxTQ9pFE7-cv4fo2I8UpndDN8feM1s",
+          "name": "Hits of 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_n4fqxTQ9pFE7-cv4fo2I8UpndDN8feM1s.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_lvsJjhLzHoBcMJgsjxa-_5_uBys41yJ74",
+          "name": "Pop Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lvsJjhLzHoBcMJgsjxa-_5_uBys41yJ74.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_kSfq_RBs5Cw5wPXoqYRYDEe_Rvtbe5wMw",
+          "name": "Dance Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kSfq_RBs5Cw5wPXoqYRYDEe_Rvtbe5wMw.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_lWDmymFwyf91hcCHqvtIMnKedeZ_aIlEM",
+          "name": "Rock Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lWDmymFwyf91hcCHqvtIMnKedeZ_aIlEM.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_lDPXqqmlAeFUH3xglgBk4i3jWhhZMyOrg",
+          "name": "Indie Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lDPXqqmlAeFUH3xglgBk4i3jWhhZMyOrg.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_kjPAhB7GpPppmkj5pZsp80yf7i8xxaHII",
+          "name": "Metal Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kjPAhB7GpPppmkj5pZsp80yf7i8xxaHII.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_nl928ngAnlRB9yBqRa_zmbZGIjIUaTLD8",
+          "name": "UK Rap Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nl928ngAnlRB9yBqRa_zmbZGIjIUaTLD8.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_lSxdVc0J4HxOJPw_GRThMqqYDk1nGDsLU",
+          "name": "Grime Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lSxdVc0J4HxOJPw_GRThMqqYDk1nGDsLU.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_mIxuM8iXEvWPdTf3hnySSgj3bv1oTwU4s",
+          "name": "Afropop Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mIxuM8iXEvWPdTf3hnySSgj3bv1oTwU4s.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_l1k1YlTR-7Htq1KPfnaBcrkDf2NqADVG8",
+          "name": "UK R&B Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_l1k1YlTR-7Htq1KPfnaBcrkDf2NqADVG8.jpg"
+        }
+      ]
+    },
     {
       "section_title": "All The Hits",
       "items": [
@@ -2432,6 +2762,71 @@
     }
   ],
   "pt": [
+    {
+      "section_title": "O ano na música",
+      "items": [
+        {
+          "id": "RDCLAK5uy_nMirC_v38q_HC5kydS1dUIcED4OF0qCAg",
+          "name": "Hits de 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nMirC_v38q_HC5kydS1dUIcED4OF0qCAg.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_l0XnpIrOrQTeRBtxCVkg4sFm_sTLlWD-c",
+          "name": "Sertanejo Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_l0XnpIrOrQTeRBtxCVkg4sFm_sTLlWD-c.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_mjEIKHqCe1SeQ-pz1NgrRxCigGlBAbMBc",
+          "name": "Funk Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mjEIKHqCe1SeQ-pz1NgrRxCigGlBAbMBc.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_mn_ngjLMFRIzXQGHIz86ReChjZaODhRfg",
+          "name": "Pagode Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mn_ngjLMFRIzXQGHIz86ReChjZaODhRfg.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_nZPSIZA7HI6pl8kAeoh-mKdkFoYFz5Fzg",
+          "name": "Gospel Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nZPSIZA7HI6pl8kAeoh-mKdkFoYFz5Fzg.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_lTvQNzJ2lo3IP-D1KmXM2SmYrmwMP-b3A",
+          "name": "Forró Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lTvQNzJ2lo3IP-D1KmXM2SmYrmwMP-b3A.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_n33XtWraYqZmr9i3wT9UDn8J29v3MrYiM",
+          "name": "Pop BR Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_n33XtWraYqZmr9i3wT9UDn8J29v3MrYiM.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_nfxCOxVwnIN3DWh0z4hUfHNDUTbgNpols",
+          "name": "Hip Hop BR Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nfxCOxVwnIN3DWh0z4hUfHNDUTbgNpols.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_nbF46CJ-l4jx2Ro-ptagzWlIUQXJkCoy0",
+          "name": "Pop Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nbF46CJ-l4jx2Ro-ptagzWlIUQXJkCoy0.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_kHtJThVNwnWFlKjeKDwCcv_mT_5myWU6E",
+          "name": "Brazilian Phonk Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kHtJThVNwnWFlKjeKDwCcv_mT_5myWU6E.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_kzUu34SmvpOIGJWGrYF_VNa358J0BO5t4",
+          "name": "K-Pop Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kzUu34SmvpOIGJWGrYF_VNa358J0BO5t4.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_meqGH_EbomopGMRo5yDWESLqHRa8fyxz0",
+          "name": "Hits do Hip Hop 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_meqGH_EbomopGMRo5yDWESLqHRa8fyxz0.jpg"
+        }
+      ]
+    },
     {
       "section_title": "Músicas novas e em alta",
       "items": [
@@ -3102,6 +3497,61 @@
   ],
   "ar": [
     {
+      "section_title": "هذا العام في الموسيقى",
+      "items": [
+        {
+          "id": "RDCLAK5uy_nE168YB-K0f94D7YAfCeZQNr4xxXKBqQ4",
+          "name": "أفضل أغاني ٢٠٢٦",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nE168YB-K0f94D7YAfCeZQNr4xxXKBqQ4.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_nSOR7Pt3-VU0xGBhsP5d2nVBCJCWLjaII",
+          "name": "أفضل الأغاني الشامية ٢٠٢٦",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nSOR7Pt3-VU0xGBhsP5d2nVBCJCWLjaII.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_mBEUYVOw0mdSuVLeSf7WaXwyQ0Kg5AtvI",
+          "name": "أفضل الأغاني العربية ٢٠٢٦",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mBEUYVOw0mdSuVLeSf7WaXwyQ0Kg5AtvI.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_lrwcJVT3ZhTVRm1Gn9HR_KHEX3Y2er9nI",
+          "name": "أفضل الأغاني العراقية ٢٠٢٦",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lrwcJVT3ZhTVRm1Gn9HR_KHEX3Y2er9nI.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_nx3cjZbBRo-nmP0mYIWw9jCYhUlfb6emc",
+          "name": "أفضل الأغاني المصرية ٢٠٢٦",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nx3cjZbBRo-nmP0mYIWw9jCYhUlfb6emc.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_lZETNVfeVuuj2PFE4GgL8YgdfUc9X_iLE",
+          "name": "أفضل الأغاني المغاربية ٢٠٢٦",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lZETNVfeVuuj2PFE4GgL8YgdfUc9X_iLE.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_llMdYOyX4v85WD2EUgxFfWBD4YnDeicsw",
+          "name": "أفضل الأغاني الخليجية ٢٠٢٦",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_llMdYOyX4v85WD2EUgxFfWBD4YnDeicsw.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_mO2Fe-BmTurOc4f-7s0XbXM9NWmFs4p6k",
+          "name": "أفضل شيلات ٢٠٢٦",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mO2Fe-BmTurOc4f-7s0XbXM9NWmFs4p6k.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_lkktbPniabvurByywh7rlm3maQA1_L34E",
+          "name": "أفضل أغاني المهرجانات و الشعبي ٢٠٢٦",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lkktbPniabvurByywh7rlm3maQA1_L34E.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_ncJrqFI-L1Sg-XfKTnYGe3UgVRFfxooWo",
+          "name": "أفضل أغاني الراب العربية ٢٠٢٦",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_ncJrqFI-L1Sg-XfKTnYGe3UgVRFfxooWo.jpg"
+        }
+      ]
+    },
+    {
       "section_title": "أغانٍ جديدة ورائجة",
       "items": [
         {
@@ -3205,44 +3655,54 @@
       "section_title": "هيب-هوب",
       "items": [
         {
-          "id": "RDCLAK5uy_lBGRuQnsG37Akr1CY4SxL0VWFbPrbO4gs",
-          "name": "أنجح أغاني \"هيب هوب\" اليوم",
-          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lBGRuQnsG37Akr1CY4SxL0VWFbPrbO4gs.jpg"
+          "id": "RDCLAK5uy_khCPU1ciZTqj-9U1M-_0exEqwMPc8J1Gk",
+          "name": "أفضل أغاني 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_khCPU1ciZTqj-9U1M-_0exEqwMPc8J1Gk.jpg"
         },
         {
-          "id": "RDCLAK5uy_nfFpW0kcdCmKFGMvORFMSqQG4QAXB2YXE",
-          "name": "ع راب",
-          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nfFpW0kcdCmKFGMvORFMSqQG4QAXB2YXE.jpg"
+          "id": "RDCLAK5uy_lZETNVfeVuuj2PFE4GgL8YgdfUc9X_iLE",
+          "name": "أفضل الأغاني المغاربية ٢٠٢٦",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lZETNVfeVuuj2PFE4GgL8YgdfUc9X_iLE.jpg"
         },
         {
-          "id": "RDCLAK5uy_l_R-6is1bNUGonnSTSg0vF7r5cDj8ENZY",
-          "name": "راب مصري",
-          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_l_R-6is1bNUGonnSTSg0vF7r5cDj8ENZY.jpg"
+          "id": "RDCLAK5uy_nx3cjZbBRo-nmP0mYIWw9jCYhUlfb6emc",
+          "name": "أفضل الأغاني المصرية ٢٠٢٦",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nx3cjZbBRo-nmP0mYIWw9jCYhUlfb6emc.jpg"
         },
         {
-          "id": "RDCLAK5uy_k0RPAZDb4p0DEIY5DKIR3vdKSGHSdIPM8",
-          "name": "راب مغاربي",
-          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_k0RPAZDb4p0DEIY5DKIR3vdKSGHSdIPM8.jpg"
+          "id": "RDCLAK5uy_mBEUYVOw0mdSuVLeSf7WaXwyQ0Kg5AtvI",
+          "name": "أفضل الأغاني العربية ٢٠٢٦",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mBEUYVOw0mdSuVLeSf7WaXwyQ0Kg5AtvI.jpg"
         },
         {
-          "id": "RDCLAK5uy_l6VW_gdtNdhXipqvA-dm4HnJfnmbArbjQ",
-          "name": "راب عربي جديد",
-          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_l6VW_gdtNdhXipqvA-dm4HnJfnmbArbjQ.jpg"
+          "id": "RDCLAK5uy_ncJrqFI-L1Sg-XfKTnYGe3UgVRFfxooWo",
+          "name": "أفضل أغاني الراب العربية ٢٠٢٦",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_ncJrqFI-L1Sg-XfKTnYGe3UgVRFfxooWo.jpg"
         },
         {
-          "id": "RDCLAK5uy_mVRuj5egfh21e-pXyA3ymx_0p4Xlg-c0I",
-          "name": "أغاني الهيب هوب الخالدة",
-          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mVRuj5egfh21e-pXyA3ymx_0p4Xlg-c0I.jpg"
+          "id": "RDCLAK5uy_nSOR7Pt3-VU0xGBhsP5d2nVBCJCWLjaII",
+          "name": "أفضل الأغاني الشامية ٢٠٢٦",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nSOR7Pt3-VU0xGBhsP5d2nVBCJCWLjaII.jpg"
         },
         {
-          "id": "RDCLAK5uy_k7O9KByATGA1TqFYhyOkylpJ6fM1avtww",
-          "name": "Clout Rising",
-          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_k7O9KByATGA1TqFYhyOkylpJ6fM1avtww.jpg"
+          "id": "RDCLAK5uy_llMdYOyX4v85WD2EUgxFfWBD4YnDeicsw",
+          "name": "أفضل الأغاني الخليجية ٢٠٢٦",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_llMdYOyX4v85WD2EUgxFfWBD4YnDeicsw.jpg"
         },
         {
-          "id": "RDCLAK5uy_ldlwpMghzMwGCDSOA4Kw6TrOCXDaqXQMo",
-          "name": "The Grime Hotlist",
-          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_ldlwpMghzMwGCDSOA4Kw6TrOCXDaqXQMo.jpg"
+          "id": "RDCLAK5uy_lrwcJVT3ZhTVRm1Gn9HR_KHEX3Y2er9nI",
+          "name": "أفضل الأغاني العراقية ٢٠٢٦",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lrwcJVT3ZhTVRm1Gn9HR_KHEX3Y2er9nI.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_lkktbPniabvurByywh7rlm3maQA1_L34E",
+          "name": "أفضل أغاني المهرجانات و الشعبي ٢٠٢٦",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lkktbPniabvurByywh7rlm3maQA1_L34E.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_mO2Fe-BmTurOc4f-7s0XbXM9NWmFs4p6k",
+          "name": "أفضل شيلات ٢٠٢٦",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mO2Fe-BmTurOc4f-7s0XbXM9NWmFs4p6k.jpg"
         }
       ]
     },
@@ -3861,6 +4321,71 @@
   ],
   "hi": [
     {
+      "section_title": "This year in music",
+      "items": [
+        {
+          "id": "RDCLAK5uy_mLQjj9Cwy3-P_-8JD5LerqvB-A6vifs54",
+          "name": "2026 के हिट्स",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mLQjj9Cwy3-P_-8JD5LerqvB-A6vifs54.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_m815XULoVnphY_FB4bhSN40VI9fJyc7TI",
+          "name": "हिंदी हिट्स 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_m815XULoVnphY_FB4bhSN40VI9fJyc7TI.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_nFrRfCrDFH66cFrvmt0Ef0EdGHVCP2USA",
+          "name": "पंजाबी हिट्स 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nFrRfCrDFH66cFrvmt0Ef0EdGHVCP2USA.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_kYpEUFxXNvVCmbwPpDsBg0wCSuLsqeLVM",
+          "name": "तेलुगु हिट्स 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kYpEUFxXNvVCmbwPpDsBg0wCSuLsqeLVM.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_mK5Tm0QWs6olkJqG_Df7EYlbbYGVxKl7M",
+          "name": "तमिल हिट्स 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mK5Tm0QWs6olkJqG_Df7EYlbbYGVxKl7M.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_mbWkGcJ6S9YebL_aHUK-09AIjhZJcoqE0",
+          "name": "देसी पॉप हिट्स 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mbWkGcJ6S9YebL_aHUK-09AIjhZJcoqE0.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_l4N0qzkcT4UVOcB9cg6JzsB3xj7StFf-A",
+          "name": "देसी हिप हॉप हिट्स 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_l4N0qzkcT4UVOcB9cg6JzsB3xj7StFf-A.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_kd23PxquL2iXbkeksbflKMaJ2VBhgwjuk",
+          "name": "इंडियन इंडी हिट्स 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kd23PxquL2iXbkeksbflKMaJ2VBhgwjuk.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_l3z_BNJVUdTcSDQWe4IUa09Olji9cEkew",
+          "name": "हरियाणवी हिट्स 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_l3z_BNJVUdTcSDQWe4IUa09Olji9cEkew.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_nuX4MIja0OIJDbtwdwJGsLhivD-JYD1t0",
+          "name": "मलयालम हिट्स 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nuX4MIja0OIJDbtwdwJGsLhivD-JYD1t0.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_kV0Qnp_w4dA-0cE2XxqUqNskTlLAGthC8",
+          "name": "कन्नड़ हिट्स 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kV0Qnp_w4dA-0cE2XxqUqNskTlLAGthC8.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_nQA_-ecmlC4UxhSYsCBNbkBDSbtC6ibkQ",
+          "name": "मराठी हिट्स 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nQA_-ecmlC4UxhSYsCBNbkBDSbtC6ibkQ.jpg"
+        }
+      ]
+    },
+    {
       "section_title": "आज सबसे ज़्यादा लोकप्रिय",
       "items": [
         {
@@ -3922,6 +4447,71 @@
           "id": "RDCLAK5uy_kjNBBWqyQ_Cy14B0P4xrcKgd39CRjXXKk",
           "name": "बॉलीवुड डांस हिटलिस्ट",
           "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kjNBBWqyQ_Cy14B0P4xrcKgd39CRjXXKk.jpg"
+        }
+      ]
+    },
+    {
+      "section_title": "International Hits of 2026",
+      "items": [
+        {
+          "id": "RDCLAK5uy_mtKQttdFDfL4DPBvYpUhevav962eQbmgM",
+          "name": "पॉप हिट्स 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mtKQttdFDfL4DPBvYpUhevav962eQbmgM.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_meqGH_EbomopGMRo5yDWESLqHRa8fyxz0",
+          "name": "हिप हॉप हिट्स 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_meqGH_EbomopGMRo5yDWESLqHRa8fyxz0.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_kzUu34SmvpOIGJWGrYF_VNa358J0BO5t4",
+          "name": "के-पॉप हिट्स 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kzUu34SmvpOIGJWGrYF_VNa358J0BO5t4.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_kHtJThVNwnWFlKjeKDwCcv_mT_5myWU6E",
+          "name": "Brazilian Phonk Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kHtJThVNwnWFlKjeKDwCcv_mT_5myWU6E.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_nU1LpD1thHP1O8IzkVUi_0YErbUG2iI0E",
+          "name": "रॉक हिट्स 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nU1LpD1thHP1O8IzkVUi_0YErbUG2iI0E.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_lfcqTTRHmq5qb176uro71If8bZGVUNryg",
+          "name": "इंडी हिट्स 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lfcqTTRHmq5qb176uro71If8bZGVUNryg.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_kHuLGBRAcZKzBFZVa_JWqHcLC-zk1FAeU",
+          "name": "डांस और इलेक्ट्रॉनिक हिट्स 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kHuLGBRAcZKzBFZVa_JWqHcLC-zk1FAeU.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_nVXvmhZeSn-DU1UVXtHTsoQDYfDFZ2JiA",
+          "name": "आर एंड बी हिट्स 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nVXvmhZeSn-DU1UVXtHTsoQDYfDFZ2JiA.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_ngw09FlWU5JrLSgxOEL_Vv7sHI0gh4bG8",
+          "name": "कंट्री हिट्स 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_ngw09FlWU5JrLSgxOEL_Vv7sHI0gh4bG8.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_mB9DlQ6PFK5OUwjAzu_vDA2XGGP0952C8",
+          "name": "मेटल हिट्स 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mB9DlQ6PFK5OUwjAzu_vDA2XGGP0952C8.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_n6lXYSVeLdmzko1UVSHLPsBCChx2oxdR0",
+          "name": "अफ्रोबीट्स हिट्स 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_n6lXYSVeLdmzko1UVSHLPsBCChx2oxdR0.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_m23E_NbqbZSFVGIlXevWRi958ALEkdJKg",
+          "name": "जे-पॉप हिट्स २०२६",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_m23E_NbqbZSFVGIlXevWRi958ALEkdJKg.jpg"
         }
       ]
     },
