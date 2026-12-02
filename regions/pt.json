@@ -333,6 +333,11 @@
     "section_title": "Sucessos do momento",
     "items": [
       {
+        "id": "RDCLAK5uy_nMirC_v38q_HC5kydS1dUIcED4OF0qCAg",
+        "name": "Hits de 2026",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nMirC_v38q_HC5kydS1dUIcED4OF0qCAg.jpg"
+      },
+      {
         "id": "RDCLAK5uy_lyO8CdV-pHd2Vu54Qzf-cFYvKJB4GiILY",
         "name": "The Hit List",
         "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lyO8CdV-pHd2Vu54Qzf-cFYvKJB4GiILY.jpg"
@@ -386,11 +391,6 @@
         "id": "RDCLAK5uy_nr96xyZDAYajRMchGlje_A0Sl-VvU0_Po",
         "name": "Trapical Trap Brasil",
         "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nr96xyZDAYajRMchGlje_A0Sl-VvU0_Po.jpg"
-      },
-      {
-        "id": "RDCLAK5uy_lgPYYooWtt2YMzGzCsIJg8TQFHzU5THCM",
-        "name": "Internet Hits",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lgPYYooWtt2YMzGzCsIJg8TQFHzU5THCM.jpg"
       }
     ]
   }
