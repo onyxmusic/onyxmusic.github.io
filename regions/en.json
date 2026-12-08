@@ -1,5 +1,50 @@
 [
   {
+    "section_title": "The Holiday Season",
+    "items": [
+      {
+        "id": "RDCLAK5uy_kOeihDkxwRjMxrIyvzrY3K-iUiWeaxZhY",
+        "name": "Christmas Hits",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kOeihDkxwRjMxrIyvzrY3K-iUiWeaxZhY.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_l39bpxtMK-nGlOep-fF0yW_rFTdG0P5Ig",
+        "name": "Classic Christmas",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_l39bpxtMK-nGlOep-fF0yW_rFTdG0P5Ig.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_lSeZWjHbMAVEQnRkHF1YYeCuOGbdMrBgY",
+        "name": "Cozy Christmas",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lSeZWjHbMAVEQnRkHF1YYeCuOGbdMrBgY.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_k_IE5_xCeyf-wLiFUN7akVxWE4THyq35o",
+        "name": "All I Want for Christmas Is Pop!",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_k_IE5_xCeyf-wLiFUN7akVxWE4THyq35o.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_mHkFNBTuR8DZUj61H5XY2onS7nRujVFx8",
+        "name": "Jazz Christmas",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mHkFNBTuR8DZUj61H5XY2onS7nRujVFx8.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_nA6JG7IerzmzPMOGq1NditZYwuws7EnqA",
+        "name": "Never-Ending Christmas",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nA6JG7IerzmzPMOGq1NditZYwuws7EnqA.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_lxFy22_u1ew69yeuNCkIy3CbtOdelW6U4",
+        "name": "Country Christmas",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lxFy22_u1ew69yeuNCkIy3CbtOdelW6U4.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_nRosVw1nN20vuULLSYAKLsajKiV9s2YjE",
+        "name": "Solo Piano Christmas",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nRosVw1nN20vuULLSYAKLsajKiV9s2YjE.jpg"
+      }
+    ]
+  },
+  {
     "section_title": "This year in music",
     "items": [
       {
@@ -83,11 +128,6 @@
         "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lBGRuQnsG37Akr1CY4SxL0VWFbPrbO4gs.jpg"
       },
       {
-        "id": "RDCLAK5uy_mEjQ-AXbQqd6l_gsdgMU-hw_UNntQ-NWE",
-        "name": "Hits of 2026 (So Far)",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mEjQ-AXbQqd6l_gsdgMU-hw_UNntQ-NWE.jpg"
-      },
-      {
         "id": "RDCLAK5uy_lOAAW-PX5XUed76iQefCxkOXd6m6ZvyiM",
         "name": "Latin Now",
         "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lOAAW-PX5XUed76iQefCxkOXd6m6ZvyiM.jpg"
@@ -126,6 +166,11 @@
         "id": "RDCLAK5uy_kUFCSc-grF3m-L_49W6p1QyGsMbueEbog",
         "name": "Caribbean Pulse",
         "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kUFCSc-grF3m-L_49W6p1QyGsMbueEbog.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_kOeihDkxwRjMxrIyvzrY3K-iUiWeaxZhY",
+        "name": "Christmas Hits",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kOeihDkxwRjMxrIyvzrY3K-iUiWeaxZhY.jpg"
       }
     ]
   },

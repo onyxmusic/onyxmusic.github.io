@@ -99,11 +99,6 @@
       "section_title": "Günün en büyük hitleri",
       "items": [
         {
-          "id": "RDCLAK5uy_kplYm7rOpLU7HMTWiuKRt3LB5gg9IH9jQ",
-          "name": "2026'nın Hitleri (Şimdiye Kadar)",
-          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kplYm7rOpLU7HMTWiuKRt3LB5gg9IH9jQ.jpg"
-        },
-        {
           "id": "RDCLAK5uy_n7OdwqgA4C6ewA6dD-YAXJEqUC0lPHqUA",
           "name": "Hit Şarkılar Türkiye",
           "img": "https://onyxmusic.github.io/images/RDCLAK5uy_n7OdwqgA4C6ewA6dD-YAXJEqUC0lPHqUA.jpg"
@@ -157,6 +152,11 @@
           "id": "RDCLAK5uy_nyWocYSe0j8kcLWxzE7KlyO8ZMI9LLCK4",
           "name": "Türkçe Akustik Hotlist",
           "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nyWocYSe0j8kcLWxzE7KlyO8ZMI9LLCK4.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_mvKJYMoCTwilbYjf-87ACK2MJahpsHrjE",
+          "name": "Arabesk Rap",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mvKJYMoCTwilbYjf-87ACK2MJahpsHrjE.jpg"
         }
       ]
     },
@@ -513,6 +513,51 @@
   ],
   "en": [
     {
+      "section_title": "The Holiday Season",
+      "items": [
+        {
+          "id": "RDCLAK5uy_kOeihDkxwRjMxrIyvzrY3K-iUiWeaxZhY",
+          "name": "Christmas Hits",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kOeihDkxwRjMxrIyvzrY3K-iUiWeaxZhY.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_l39bpxtMK-nGlOep-fF0yW_rFTdG0P5Ig",
+          "name": "Classic Christmas",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_l39bpxtMK-nGlOep-fF0yW_rFTdG0P5Ig.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_lSeZWjHbMAVEQnRkHF1YYeCuOGbdMrBgY",
+          "name": "Cozy Christmas",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lSeZWjHbMAVEQnRkHF1YYeCuOGbdMrBgY.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_k_IE5_xCeyf-wLiFUN7akVxWE4THyq35o",
+          "name": "All I Want for Christmas Is Pop!",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_k_IE5_xCeyf-wLiFUN7akVxWE4THyq35o.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_mHkFNBTuR8DZUj61H5XY2onS7nRujVFx8",
+          "name": "Jazz Christmas",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mHkFNBTuR8DZUj61H5XY2onS7nRujVFx8.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_nA6JG7IerzmzPMOGq1NditZYwuws7EnqA",
+          "name": "Never-Ending Christmas",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nA6JG7IerzmzPMOGq1NditZYwuws7EnqA.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_lxFy22_u1ew69yeuNCkIy3CbtOdelW6U4",
+          "name": "Country Christmas",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lxFy22_u1ew69yeuNCkIy3CbtOdelW6U4.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_nRosVw1nN20vuULLSYAKLsajKiV9s2YjE",
+          "name": "Solo Piano Christmas",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nRosVw1nN20vuULLSYAKLsajKiV9s2YjE.jpg"
+        }
+      ]
+    },
+    {
       "section_title": "This year in music",
       "items": [
         {
@@ -596,11 +641,6 @@
           "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lBGRuQnsG37Akr1CY4SxL0VWFbPrbO4gs.jpg"
         },
         {
-          "id": "RDCLAK5uy_mEjQ-AXbQqd6l_gsdgMU-hw_UNntQ-NWE",
-          "name": "Hits of 2026 (So Far)",
-          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mEjQ-AXbQqd6l_gsdgMU-hw_UNntQ-NWE.jpg"
-        },
-        {
           "id": "RDCLAK5uy_lOAAW-PX5XUed76iQefCxkOXd6m6ZvyiM",
           "name": "Latin Now",
           "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lOAAW-PX5XUed76iQefCxkOXd6m6ZvyiM.jpg"
@@ -639,6 +679,11 @@
           "id": "RDCLAK5uy_kUFCSc-grF3m-L_49W6p1QyGsMbueEbog",
           "name": "Caribbean Pulse",
           "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kUFCSc-grF3m-L_49W6p1QyGsMbueEbog.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_kOeihDkxwRjMxrIyvzrY3K-iUiWeaxZhY",
+          "name": "Christmas Hits",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kOeihDkxwRjMxrIyvzrY3K-iUiWeaxZhY.jpg"
         }
       ]
     },
@@ -1538,6 +1583,16 @@
           "id": "RDCLAK5uy_l8kJfTElp2zFMop7IboOXetbbKU3a9VeQ",
           "name": "REST Turkish Rap",
           "img": "https://onyxmusic.github.io/images/RDCLAK5uy_l8kJfTElp2zFMop7IboOXetbbKU3a9VeQ.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_nwLjTxbhH7Ng3q4pCbUdtxascis5Adj5g",
+          "name": "Die ultimativen Weihnachtshits",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nwLjTxbhH7Ng3q4pCbUdtxascis5Adj5g.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_ne5edDvuwxh-mYfP7Yn0psRzFOvDd_Igw",
+          "name": "Die Hits 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_ne5edDvuwxh-mYfP7Yn0psRzFOvDd_Igw.jpg"
         }
       ]
     },
@@ -3648,6 +3703,16 @@
           "id": "RDCLAK5uy_mu-BhJj3yO1OXEMzahs_aJVtNWJwAwFEE",
           "name": "Highline R&B",
           "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mu-BhJj3yO1OXEMzahs_aJVtNWJwAwFEE.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_khCPU1ciZTqj-9U1M-_0exEqwMPc8J1Gk",
+          "name": "أفضل أغاني 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_khCPU1ciZTqj-9U1M-_0exEqwMPc8J1Gk.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_nE168YB-K0f94D7YAfCeZQNr4xxXKBqQ4",
+          "name": "أفضل أغاني ٢٠٢٦",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nE168YB-K0f94D7YAfCeZQNr4xxXKBqQ4.jpg"
         }
       ]
     },
@@ -5189,6 +5254,11 @@
           "id": "RDCLAK5uy_kLWIr9gv1XLlPbaDS965-Db4TrBoUTxQ8",
           "name": "本日熱門舞曲",
           "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kLWIr9gv1XLlPbaDS965-Db4TrBoUTxQ8.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_kUIYz2g4iNum0SG1BzZuz_DHx75c4tHEE",
+          "name": "Hits of 2026",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kUIYz2g4iNum0SG1BzZuz_DHx75c4tHEE.jpg"
         }
       ]
     },
