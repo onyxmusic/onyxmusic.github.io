@@ -59,6 +59,11 @@
       "section_title": "Yeni ve trend olan şarkılar",
       "items": [
         {
+          "id": "RDCLAK5uy_ncwbM766_rhOk_JllLnAXmv_5v21_b2bc",
+          "name": "RELEASED",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_ncwbM766_rhOk_JllLnAXmv_5v21_b2bc.jpg"
+        },
+        {
           "id": "RDCLAK5uy_k31GPZp_nSsHeJEniR4MqtqFBRJatI-JI",
           "name": "Yeni Türkçe Pop",
           "img": "https://onyxmusic.github.io/images/RDCLAK5uy_k31GPZp_nSsHeJEniR4MqtqFBRJatI-JI.jpg"
@@ -544,6 +549,11 @@
           "id": "RDCLAK5uy_lxFy22_u1ew69yeuNCkIy3CbtOdelW6U4",
           "name": "Country Christmas",
           "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lxFy22_u1ew69yeuNCkIy3CbtOdelW6U4.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_nRosVw1nN20vuULLSYAKLsajKiV9s2YjE",
+          "name": "Solo Piano Christmas",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nRosVw1nN20vuULLSYAKLsajKiV9s2YjE.jpg"
         }
       ]
     },
