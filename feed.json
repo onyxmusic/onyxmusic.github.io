@@ -59,6 +59,11 @@
       "section_title": "Yeni ve trend olan şarkılar",
       "items": [
         {
+          "id": "RDCLAK5uy_ncwbM766_rhOk_JllLnAXmv_5v21_b2bc",
+          "name": "RELEASED",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_ncwbM766_rhOk_JllLnAXmv_5v21_b2bc.jpg"
+        },
+        {
           "id": "RDCLAK5uy_k31GPZp_nSsHeJEniR4MqtqFBRJatI-JI",
           "name": "Yeni Türkçe Pop",
           "img": "https://onyxmusic.github.io/images/RDCLAK5uy_k31GPZp_nSsHeJEniR4MqtqFBRJatI-JI.jpg"
@@ -920,6 +925,71 @@
   ],
   "fr": [
     {
+      "section_title": "Joyeuses fêtes 🎄",
+      "items": [
+        {
+          "id": "RDCLAK5uy_lVmXfaei3QudPauvtqEQ1YlR08hgP4fxg",
+          "name": "Les essentiels de Noël",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lVmXfaei3QudPauvtqEQ1YlR08hgP4fxg.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_n2TT5mI4-pQ7OOsJRoU3_HmqcCeL9VVUs",
+          "name": "Noël à la française",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_n2TT5mI4-pQ7OOsJRoU3_HmqcCeL9VVUs.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_lSeZWjHbMAVEQnRkHF1YYeCuOGbdMrBgY",
+          "name": "Cozy Christmas",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lSeZWjHbMAVEQnRkHF1YYeCuOGbdMrBgY.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_mg2Wd7Kt__DL3kQQM8L5KhiFaS7HGUg6A",
+          "name": "A Pop Christmas",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mg2Wd7Kt__DL3kQQM8L5KhiFaS7HGUg6A.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_nctYaJlTEYxQZQtlgckX6yj49viNEQKtk",
+          "name": "Soul de Noël",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nctYaJlTEYxQZQtlgckX6yj49viNEQKtk.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_lu_DWkCX9Qz5upUBcvrs3nv8dgpbwxc0w",
+          "name": "Vintage Christmas Crooners",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lu_DWkCX9Qz5upUBcvrs3nv8dgpbwxc0w.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_nRosVw1nN20vuULLSYAKLsajKiV9s2YjE",
+          "name": "Solo Piano Christmas",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nRosVw1nN20vuULLSYAKLsajKiV9s2YjE.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_mKDiMXIyIT5TOjZMvKBN3ZHzcudPgE-7I",
+          "name": "Noël chez Disney",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mKDiMXIyIT5TOjZMvKBN3ZHzcudPgE-7I.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_kEaLKZAQJxM2DaHzuKLnRnsAUxdwoDuvU",
+          "name": "Christmas Reggae",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kEaLKZAQJxM2DaHzuKLnRnsAUxdwoDuvU.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_mpMBM7AdsYUDPwZyMpMxcnfmxsoFU2IQI",
+          "name": "Chorales de Noël",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mpMBM7AdsYUDPwZyMpMxcnfmxsoFU2IQI.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_ns_7iFqhfVCErwXjIg53Cyo6ms09EiOQA",
+          "name": "Guitares acoustiques de Noël",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_ns_7iFqhfVCErwXjIg53Cyo6ms09EiOQA.jpg"
+        },
+        {
+          "id": "RDCLAK5uy_n5i-UazJo27KJnni1I4822OkvqC7GCOys",
+          "name": "Évangile de Noël",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_n5i-UazJo27KJnni1I4822OkvqC7GCOys.jpg"
+        }
+      ]
+    },
+    {
       "section_title": "L'année 2026 en musique",
       "items": [
         {
@@ -985,67 +1055,67 @@
       ]
     },
     {
-      "section_title": "Joyeuses fêtes 🎄",
+      "section_title": "Douceurs d'hiver ❄️",
       "items": [
         {
-          "id": "RDCLAK5uy_lVmXfaei3QudPauvtqEQ1YlR08hgP4fxg",
-          "name": "Les essentiels de Noël",
-          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lVmXfaei3QudPauvtqEQ1YlR08hgP4fxg.jpg"
+          "id": "RDCLAK5uy_mmzX4svJr8fA9oklqatnYROUBdAaZFJag",
+          "name": "Paresse hivernale",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mmzX4svJr8fA9oklqatnYROUBdAaZFJag.jpg"
         },
         {
-          "id": "RDCLAK5uy_n2TT5mI4-pQ7OOsJRoU3_HmqcCeL9VVUs",
-          "name": "Noël à la française",
-          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_n2TT5mI4-pQ7OOsJRoU3_HmqcCeL9VVUs.jpg"
+          "id": "RDCLAK5uy_mPmYbqPIJ2C20lzdy9hyRU1ThPlZIDdog",
+          "name": "Acoustic Soul",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mPmYbqPIJ2C20lzdy9hyRU1ThPlZIDdog.jpg"
         },
         {
-          "id": "RDCLAK5uy_lSeZWjHbMAVEQnRkHF1YYeCuOGbdMrBgY",
-          "name": "Cozy Christmas",
-          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lSeZWjHbMAVEQnRkHF1YYeCuOGbdMrBgY.jpg"
+          "id": "RDCLAK5uy_neriXH6JbZPr7Pf4LOi5bGQP-_lWRZXs4",
+          "name": "Jazz cosy",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_neriXH6JbZPr7Pf4LOi5bGQP-_lWRZXs4.jpg"
         },
         {
-          "id": "RDCLAK5uy_mg2Wd7Kt__DL3kQQM8L5KhiFaS7HGUg6A",
-          "name": "A Pop Christmas",
-          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mg2Wd7Kt__DL3kQQM8L5KhiFaS7HGUg6A.jpg"
+          "id": "RDCLAK5uy_kFiFlofDDuvu9gYiBrcI8cMG3V2Lab8xA",
+          "name": "Les pépites du blues",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kFiFlofDDuvu9gYiBrcI8cMG3V2Lab8xA.jpg"
         },
         {
-          "id": "RDCLAK5uy_nctYaJlTEYxQZQtlgckX6yj49viNEQKtk",
-          "name": "Soul de Noël",
-          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nctYaJlTEYxQZQtlgckX6yj49viNEQKtk.jpg"
+          "id": "RDCLAK5uy_kluqSMlnog1GDp3fK-kzf787f9DMW8LB0",
+          "name": "All-Time Easy Acoustics",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kluqSMlnog1GDp3fK-kzf787f9DMW8LB0.jpg"
         },
         {
-          "id": "RDCLAK5uy_lu_DWkCX9Qz5upUBcvrs3nv8dgpbwxc0w",
-          "name": "Vintage Christmas Crooners",
-          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lu_DWkCX9Qz5upUBcvrs3nv8dgpbwxc0w.jpg"
+          "id": "RDCLAK5uy_nDL8KeBrUagwyISwNmyEiSfYgz1gVCesg",
+          "name": "Mellow Pop Classics",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nDL8KeBrUagwyISwNmyEiSfYgz1gVCesg.jpg"
         },
         {
-          "id": "RDCLAK5uy_nRosVw1nN20vuULLSYAKLsajKiV9s2YjE",
-          "name": "Solo Piano Christmas",
-          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nRosVw1nN20vuULLSYAKLsajKiV9s2YjE.jpg"
+          "id": "RDCLAK5uy_myKuYkToAORR373-EsYthe5D4hBd5Gprg",
+          "name": "Soul-stice d'hiver",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_myKuYkToAORR373-EsYthe5D4hBd5Gprg.jpg"
         },
         {
-          "id": "RDCLAK5uy_mKDiMXIyIT5TOjZMvKBN3ZHzcudPgE-7I",
-          "name": "Noël chez Disney",
-          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mKDiMXIyIT5TOjZMvKBN3ZHzcudPgE-7I.jpg"
+          "id": "RDCLAK5uy_mItjo5v7FEAngOlR08hW5s5TtIwfrexxY",
+          "name": "Winter Pop Classics",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mItjo5v7FEAngOlR08hW5s5TtIwfrexxY.jpg"
         },
         {
-          "id": "RDCLAK5uy_kEaLKZAQJxM2DaHzuKLnRnsAUxdwoDuvU",
-          "name": "Christmas Reggae",
-          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kEaLKZAQJxM2DaHzuKLnRnsAUxdwoDuvU.jpg"
+          "id": "RDCLAK5uy_mSaYvcoVvag_GrAc593WX3MoxTLvUXYT8",
+          "name": "Soirée détente",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mSaYvcoVvag_GrAc593WX3MoxTLvUXYT8.jpg"
         },
         {
-          "id": "RDCLAK5uy_mpMBM7AdsYUDPwZyMpMxcnfmxsoFU2IQI",
-          "name": "Chorales de Noël",
-          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mpMBM7AdsYUDPwZyMpMxcnfmxsoFU2IQI.jpg"
+          "id": "RDCLAK5uy_n2MRgJm8KVbRLo9wpqSGGX8CQ8rLCRsWg",
+          "name": "Chill house",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_n2MRgJm8KVbRLo9wpqSGGX8CQ8rLCRsWg.jpg"
         },
         {
-          "id": "RDCLAK5uy_ns_7iFqhfVCErwXjIg53Cyo6ms09EiOQA",
-          "name": "Guitares acoustiques de Noël",
-          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_ns_7iFqhfVCErwXjIg53Cyo6ms09EiOQA.jpg"
+          "id": "RDCLAK5uy_nm4NA8cldZNPqj1D0ayZxfySeY89qedRs",
+          "name": "Jazz en douceur",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nm4NA8cldZNPqj1D0ayZxfySeY89qedRs.jpg"
         },
         {
-          "id": "RDCLAK5uy_n5i-UazJo27KJnni1I4822OkvqC7GCOys",
-          "name": "Évangile de Noël",
-          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_n5i-UazJo27KJnni1I4822OkvqC7GCOys.jpg"
+          "id": "RDCLAK5uy_nf4i-zbIzi7sl3y2RK4UCwcak4ikssdys",
+          "name": "Pop au piano",
+          "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nf4i-zbIzi7sl3y2RK4UCwcak4ikssdys.jpg"
         }
       ]
     },
