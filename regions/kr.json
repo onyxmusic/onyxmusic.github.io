@@ -130,31 +130,6 @@
     ]
   },
   {
-    "section_title": "인기 차트",
-    "items": [
-      {
-        "id": "PL4fGSI1pDJn6jXS_Tv_N9B8Z0HTRVJE0m",
-        "name": "한국 인기곡 Top100",
-        "img": "https://onyxmusic.github.io/images/PL4fGSI1pDJn6jXS_Tv_N9B8Z0HTRVJE0m.jpg"
-      },
-      {
-        "id": "PL4fGSI1pDJn5S09aId3dUGp40ygUqmPGc",
-        "name": "한국 인기 뮤직비디오 Top100",
-        "img": "https://onyxmusic.github.io/images/PL4fGSI1pDJn5S09aId3dUGp40ygUqmPGc.jpg"
-      },
-      {
-        "id": "PL4fGSI1pDJn6puJdseH2Rt9sMvt9E2M4i",
-        "name": "글로벌 인기곡 Top100",
-        "img": "https://onyxmusic.github.io/images/PL4fGSI1pDJn6puJdseH2Rt9sMvt9E2M4i.jpg"
-      },
-      {
-        "id": "PL4fGSI1pDJn5kI81J1fYWK5eZRl1zJ5kM",
-        "name": "글로벌 인기 뮤직비디오 Top100",
-        "img": "https://onyxmusic.github.io/images/PL4fGSI1pDJn5kI81J1fYWK5eZRl1zJ5kM.jpg"
-      }
-    ]
-  },
-  {
     "section_title": "신규 및 인기 급상승 음악",
     "items": [
       {
