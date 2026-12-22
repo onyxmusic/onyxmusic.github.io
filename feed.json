@@ -801,6 +801,61 @@
           "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nfs_t4FUu00E5ED6lveEBBX1VMYe1mFjk.jpg"
         }
       ]
+    },
+    {
+      "section_title": "Top Charts",
+      "items": [
+        {
+          "id": "PL4fGSI1pDJn6O1LS0XSdF3RyO0Rq_LDeI",
+          "name": "Top 100 Songs United States",
+          "img": "https://onyxmusic.github.io/images/PL4fGSI1pDJn6O1LS0XSdF3RyO0Rq_LDeI.jpg"
+        },
+        {
+          "id": "PL4fGSI1pDJn69On1f-8NAvX_CYlx7QyZc",
+          "name": "Top 100 Music Videos United States",
+          "img": "https://onyxmusic.github.io/images/PL4fGSI1pDJn69On1f-8NAvX_CYlx7QyZc.jpg"
+        },
+        {
+          "id": "PL4fGSI1pDJn6puJdseH2Rt9sMvt9E2M4i",
+          "name": "Top 100 Songs Global",
+          "img": "https://onyxmusic.github.io/images/PL4fGSI1pDJn6puJdseH2Rt9sMvt9E2M4i.jpg"
+        },
+        {
+          "id": "PL4fGSI1pDJn5kI81J1fYWK5eZRl1zJ5kM",
+          "name": "Top 100 Music Videos Global",
+          "img": "https://onyxmusic.github.io/images/PL4fGSI1pDJn5kI81J1fYWK5eZRl1zJ5kM.jpg"
+        },
+        {
+          "id": "PL4fGSI1pDJn77aK7sAW2AT0oOzo5inWY8",
+          "name": "Top 50 Pop Music Videos United States",
+          "img": "https://onyxmusic.github.io/images/PL4fGSI1pDJn77aK7sAW2AT0oOzo5inWY8.jpg"
+        },
+        {
+          "id": "PL4fGSI1pDJn4fmCoF1vKHLtivI0f9yHiF",
+          "name": "Top 50 Hip Hop Music Videos United States",
+          "img": "https://onyxmusic.github.io/images/PL4fGSI1pDJn4fmCoF1vKHLtivI0f9yHiF.jpg"
+        },
+        {
+          "id": "PL4fGSI1pDJn5O8siDeZuI_4hbk6JWtTX1",
+          "name": "Top 50 Latin Music Videos United States",
+          "img": "https://onyxmusic.github.io/images/PL4fGSI1pDJn5O8siDeZuI_4hbk6JWtTX1.jpg"
+        },
+        {
+          "id": "PL4fGSI1pDJn4EBsWVeFpcSAVOFMfhyipg",
+          "name": "Top 50 Country & Americana Music Videos United States",
+          "img": "https://onyxmusic.github.io/images/PL4fGSI1pDJn4EBsWVeFpcSAVOFMfhyipg.jpg"
+        },
+        {
+          "id": "PL4fGSI1pDJn5LOptOQixqnzXNGjNXAgYY",
+          "name": "Top 50 Rock Music Videos United States",
+          "img": "https://onyxmusic.github.io/images/PL4fGSI1pDJn5LOptOQixqnzXNGjNXAgYY.jpg"
+        },
+        {
+          "id": "PL4fGSI1pDJn4w4wTTgOmP_S80PoCtbGrL",
+          "name": "Top 50 Hard Rock & Metal Music Videos United States",
+          "img": "https://onyxmusic.github.io/images/PL4fGSI1pDJn4w4wTTgOmP_S80PoCtbGrL.jpg"
+        }
+      ]
     }
   ],
   "fr": [
