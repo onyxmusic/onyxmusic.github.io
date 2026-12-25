@@ -226,3 +226,6 @@ rubiconproject.com, 22884, DIRECT, 0bfd66d529a55807
 # Equativ - Sharethrough
 sharethrough.com, 4194-OB, RESELLER, 060d053dcf45cbf3
 sharethrough.com, 4194, RESELLER, 060d053dcf45cbf3
+
+# PubMatic
+pubmatic.com, 159856, DIRECT, 5d62403b186f2ace
