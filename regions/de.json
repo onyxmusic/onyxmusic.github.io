@@ -1,31 +1,131 @@
 [
   {
-    "section_title": "Weihnachten!",
+    "section_title": "Silvester",
     "items": [
       {
-        "id": "RDCLAK5uy_l-yvJLCG9TGJPtL7jXtliGkET8j-tSHU0",
-        "name": "Ultimative Weihnachtshits",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_l-yvJLCG9TGJPtL7jXtliGkET8j-tSHU0.jpg"
+        "id": "RDCLAK5uy_mSCaVa_zg31mRaYtPsx8Z7k0veZRDj_NI",
+        "name": "Die Größten Silvester Hits",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mSCaVa_zg31mRaYtPsx8Z7k0veZRDj_NI.jpg"
       },
       {
-        "id": "RDCLAK5uy_maK3sxs3gzqay8lSrqJU4vAOwElcCzBiE",
-        "name": "Schlager Weihnachten",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_maK3sxs3gzqay8lSrqJU4vAOwElcCzBiE.jpg"
+        "id": "RDCLAK5uy_khNGopKCT_t38MZ1W7z4kERrqprkXovxo",
+        "name": "Megahits der 80er",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_khNGopKCT_t38MZ1W7z4kERrqprkXovxo.jpg"
       },
       {
-        "id": "RDCLAK5uy_mjABHmQQwWLNQKHSC9cLQ9Yg_Q_S6L6wo",
-        "name": "Neue Weihnachtshits",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mjABHmQQwWLNQKHSC9cLQ9Yg_Q_S6L6wo.jpg"
+        "id": "RDCLAK5uy_n6SrZCXHJyauQkV7oJurMirl_-kbQAqEg",
+        "name": "Megahits der 90er",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_n6SrZCXHJyauQkV7oJurMirl_-kbQAqEg.jpg"
       },
       {
-        "id": "RDCLAK5uy_l4mcmpPW7O1gQ6fwAB-Di95Ck5h_KCI0Q",
-        "name": "Traditionelle deutsche Weihnachtslieder",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_l4mcmpPW7O1gQ6fwAB-Di95Ck5h_KCI0Q.jpg"
+        "id": "RDCLAK5uy_m5BMYwuJbcooMFbKC821i2yIljq-MC-fk",
+        "name": "Party Time",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_m5BMYwuJbcooMFbKC821i2yIljq-MC-fk.jpg"
       },
       {
-        "id": "RDCLAK5uy_nA6JG7IerzmzPMOGq1NditZYwuws7EnqA",
-        "name": "Never-Ending Christmas",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nA6JG7IerzmzPMOGq1NditZYwuws7EnqA.jpg"
+        "id": "RDCLAK5uy_kh8Lql3OCDc5uAW9WsrPpQFymSgp5euyI",
+        "name": "Neue Deutsche Welle",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kh8Lql3OCDc5uAW9WsrPpQFymSgp5euyI.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_nnb9fZvK1_GAwF1WL251R55gV5F8Zc-uY",
+        "name": "Megahits der 10er",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nnb9fZvK1_GAwF1WL251R55gV5F8Zc-uY.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_mUGmSJdYQ0-QVRlHtO6i31P9z777fp2mQ",
+        "name": "Megahits der 00er",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mUGmSJdYQ0-QVRlHtO6i31P9z777fp2mQ.jpg"
+      }
+    ]
+  },
+  {
+    "section_title": "All-Time-Hits",
+    "items": [
+      {
+        "id": "RDCLAK5uy_khNGopKCT_t38MZ1W7z4kERrqprkXovxo",
+        "name": "Megahits der 80er",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_khNGopKCT_t38MZ1W7z4kERrqprkXovxo.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_mgp55cLDaUpOfO6foH8FeCecHjwcf7WQk",
+        "name": "Schlagerklassiker",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mgp55cLDaUpOfO6foH8FeCecHjwcf7WQk.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_kOXsvZ4T6fkCUI0c2SzeW0attMxbnPSsQ",
+        "name": "Deutscher Hip-Hop: Allstars",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kOXsvZ4T6fkCUI0c2SzeW0attMxbnPSsQ.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_nmS3YoxSwVVQk9lEQJ0UX4ZCjXsW_psU8",
+        "name": "Pop's Biggest Hits",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nmS3YoxSwVVQk9lEQJ0UX4ZCjXsW_psU8.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_n6SrZCXHJyauQkV7oJurMirl_-kbQAqEg",
+        "name": "Megahits der 90er",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_n6SrZCXHJyauQkV7oJurMirl_-kbQAqEg.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_nZiG9ehz_MQoWQxY5yElsLHCcG0tv9PRg",
+        "name": "Classic Rock's Greatest Hits",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nZiG9ehz_MQoWQxY5yElsLHCcG0tv9PRg.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_kP2172rQNb3KFXz880xp6M98R_ME5CIKA",
+        "name": "Hip-Hop Classics",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kP2172rQNb3KFXz880xp6M98R_ME5CIKA.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_kh8Lql3OCDc5uAW9WsrPpQFymSgp5euyI",
+        "name": "Neue Deutsche Welle",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kh8Lql3OCDc5uAW9WsrPpQFymSgp5euyI.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_kvH_VWOl1tx0Ad4H2F_4jaTMnImcuCFXc",
+        "name": "Deutschpop Throwback",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kvH_VWOl1tx0Ad4H2F_4jaTMnImcuCFXc.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_nnb9fZvK1_GAwF1WL251R55gV5F8Zc-uY",
+        "name": "Megahits der 10er",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nnb9fZvK1_GAwF1WL251R55gV5F8Zc-uY.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_mUGmSJdYQ0-QVRlHtO6i31P9z777fp2mQ",
+        "name": "Megahits der 00er",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mUGmSJdYQ0-QVRlHtO6i31P9z777fp2mQ.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_n2cB9bcNdoboeec971YTzpvg3XUI0hyQg",
+        "name": "Indie Gold",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_n2cB9bcNdoboeec971YTzpvg3XUI0hyQg.jpg"
+      }
+    ]
+  },
+  {
+    "section_title": "Mit Energie ins neue Jahr!",
+    "items": [
+      {
+        "id": "RDCLAK5uy_lE8vDUUYCoBsJBbfDuXtEvUFS0T5kno3E",
+        "name": "Hits zum Mitsingen",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lE8vDUUYCoBsJBbfDuXtEvUFS0T5kno3E.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_lWy02cQBnTVTlwuRauaGKeUDH3L6PXNxI",
+        "name": "Feel-Good Classic Rock",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_lWy02cQBnTVTlwuRauaGKeUDH3L6PXNxI.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_kvmdYWgmu7MBsrWUzv53AyF02ytmE18bo",
+        "name": "Gute Laune Pop",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kvmdYWgmu7MBsrWUzv53AyF02ytmE18bo.jpg"
+      },
+      {
+        "id": "RDCLAK5uy_nJbR-8l4mhUUclTVrykXZdK1vqjU3caCg",
+        "name": "Frische Energie",
+        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nJbR-8l4mhUUclTVrykXZdK1vqjU3caCg.jpg"
       }
     ]
   },
@@ -121,71 +221,6 @@
         "id": "RDCLAK5uy_kb7EBi6y3GrtJri4_ZH56Ms786DFEimbM",
         "name": "Lo-Fi Loft",
         "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kb7EBi6y3GrtJri4_ZH56Ms786DFEimbM.jpg"
-      }
-    ]
-  },
-  {
-    "section_title": "All-Time-Hits",
-    "items": [
-      {
-        "id": "RDCLAK5uy_khNGopKCT_t38MZ1W7z4kERrqprkXovxo",
-        "name": "Megahits der 80er",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_khNGopKCT_t38MZ1W7z4kERrqprkXovxo.jpg"
-      },
-      {
-        "id": "RDCLAK5uy_mgp55cLDaUpOfO6foH8FeCecHjwcf7WQk",
-        "name": "Schlagerklassiker",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mgp55cLDaUpOfO6foH8FeCecHjwcf7WQk.jpg"
-      },
-      {
-        "id": "RDCLAK5uy_kOXsvZ4T6fkCUI0c2SzeW0attMxbnPSsQ",
-        "name": "Deutscher Hip-Hop: Allstars",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kOXsvZ4T6fkCUI0c2SzeW0attMxbnPSsQ.jpg"
-      },
-      {
-        "id": "RDCLAK5uy_nmS3YoxSwVVQk9lEQJ0UX4ZCjXsW_psU8",
-        "name": "Pop's Biggest Hits",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nmS3YoxSwVVQk9lEQJ0UX4ZCjXsW_psU8.jpg"
-      },
-      {
-        "id": "RDCLAK5uy_n6SrZCXHJyauQkV7oJurMirl_-kbQAqEg",
-        "name": "Megahits der 90er",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_n6SrZCXHJyauQkV7oJurMirl_-kbQAqEg.jpg"
-      },
-      {
-        "id": "RDCLAK5uy_nZiG9ehz_MQoWQxY5yElsLHCcG0tv9PRg",
-        "name": "Classic Rock's Greatest Hits",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nZiG9ehz_MQoWQxY5yElsLHCcG0tv9PRg.jpg"
-      },
-      {
-        "id": "RDCLAK5uy_kP2172rQNb3KFXz880xp6M98R_ME5CIKA",
-        "name": "Hip-Hop Classics",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kP2172rQNb3KFXz880xp6M98R_ME5CIKA.jpg"
-      },
-      {
-        "id": "RDCLAK5uy_kh8Lql3OCDc5uAW9WsrPpQFymSgp5euyI",
-        "name": "Neue Deutsche Welle",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kh8Lql3OCDc5uAW9WsrPpQFymSgp5euyI.jpg"
-      },
-      {
-        "id": "RDCLAK5uy_kvH_VWOl1tx0Ad4H2F_4jaTMnImcuCFXc",
-        "name": "Deutschpop Throwback",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_kvH_VWOl1tx0Ad4H2F_4jaTMnImcuCFXc.jpg"
-      },
-      {
-        "id": "RDCLAK5uy_nnb9fZvK1_GAwF1WL251R55gV5F8Zc-uY",
-        "name": "Megahits der 10er",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_nnb9fZvK1_GAwF1WL251R55gV5F8Zc-uY.jpg"
-      },
-      {
-        "id": "RDCLAK5uy_mUGmSJdYQ0-QVRlHtO6i31P9z777fp2mQ",
-        "name": "Megahits der 00er",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_mUGmSJdYQ0-QVRlHtO6i31P9z777fp2mQ.jpg"
-      },
-      {
-        "id": "RDCLAK5uy_n2cB9bcNdoboeec971YTzpvg3XUI0hyQg",
-        "name": "Indie Gold",
-        "img": "https://onyxmusic.github.io/images/RDCLAK5uy_n2cB9bcNdoboeec971YTzpvg3XUI0hyQg.jpg"
       }
     ]
   },
